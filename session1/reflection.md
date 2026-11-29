@@ -32,3 +32,7 @@ Commands such as `git status`, `git add`, `git commit`, `git branch`, `git switc
 | Push | The process of uploading local commits to a remote repository. |
 | Pull | The process of downloading and integrating changes from a remote repository into the local repository. |
 | Clone | The process of creating a local copy of an existing remote repository. |
+
+## Method
+
+I used the Git command line through Git Bash to perform all repository operations, including initializing repositories, tracking changes, creating branches, committing changes, merging branches, cloning repositories, and synchronizing changes with GitHub.
